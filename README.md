@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/5d14b104-6e32-4168-9d45-d38c9
 3. Run the app:
    `npm run dev`
 "# egoto-b-ta" 
+"# egoto-b-ta" 
